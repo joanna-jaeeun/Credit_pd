@@ -1,0 +1,19 @@
+# Data (Kaggle competition data - do not redistribute)
+data/
+*.csv
+*.xls
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
